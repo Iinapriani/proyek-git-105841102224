@@ -1,20 +1,48 @@
-# Kalkulator Interaktif
+# \# Kalkulator Interaktif
 
-Program kalkulator interaktif berbasis Python yang dijalankan melalui terminal.
+# 
 
-## Cara Menjalankan
+# Program kalkulator interaktif berbasis Python yang dijalankan melalui terminal.
 
-python kalkulator.py
+# 
 
-## Fitur
+# \## Cara Menjalankan
 
-- Menu operasi kalkulator
-- Penjumlahan dan pengurangan
-- Perkalian dan pembagian
-- Validasi input angka
-- Riwayat perhitungan
+# 
 
-## Penulis
+# Jalankan perintah berikut di terminal:
 
-- Nama: Iin Apriani
-- NIM: 105841102224
+# 
+
+# ```bash
+
+# python kalkulator.py
+
+# ```
+
+# 
+
+# \## Fitur
+
+# 
+
+# \- Menu operasi kalkulator
+
+# \- Penjumlahan dan pengurangan
+
+# \- Perkalian dan pembagian
+
+# \- Validasi input angka
+
+# \- Riwayat perhitungan
+
+# 
+
+# \## Penulis
+
+# 
+
+# \- \*\*Nama:\*\* Iin Apriani
+
+# \- \*\*NIM:\*\* 105841102224
+
