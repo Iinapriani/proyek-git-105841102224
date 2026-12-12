@@ -1,3 +1,4 @@
+
 def tampilkan_menu():
     print("\n=== KALKULATOR INTERAKTIF ===")
     print("1. Penjumlahan")
@@ -28,8 +29,20 @@ while True:
         hasil = angka1 - angka2
         print("Hasil pengurangan:", hasil)
 
-    elif pilihan in ["3", "4"]:
-        print("Fitur ini akan ditambahkan pada tahap berikutnya.")
+    elif pilihan == "3":
+        angka1 = float(input("Masukkan angka pertama: "))
+        angka2 = float(input("Masukkan angka kedua: "))
+        hasil = angka1 * angka2
+        print("Hasil perkalian:", hasil)
+
+    elif pilihan == "4":
+        angka1 = float(input("Masukkan angka pertama: "))
+        angka2 = float(input("Masukkan angka kedua: "))
+        if angka2 == 0:
+            print("Error: Tidak bisa membagi dengan nol!")
+        else:
+            hasil = angka1 / angka2
+            print("Hasil pembagian:", hasil)
 
     else:
         print("Pilihan tidak tersedia!")
