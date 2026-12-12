@@ -8,6 +8,15 @@ def tampilkan_menu():
     print("5. Keluar")
 
 
+def input_angka(pesan):
+    while True:
+        try:
+            angka = float(input(pesan))
+            return angka
+        except ValueError:
+            print("Error: Masukkan angka yang benar!")
+
+
 while True:
     tampilkan_menu()
 
@@ -17,32 +26,28 @@ while True:
         print("Terima kasih telah menggunakan kalkulator!")
         break
 
-    elif pilihan == "1":
-        angka1 = float(input("Masukkan angka pertama: "))
-        angka2 = float(input("Masukkan angka kedua: "))
-        hasil = angka1 + angka2
-        print("Hasil penjumlahan:", hasil)
+    elif pilihan in ["1", "2", "3", "4"]:
+        angka1 = input_angka("Masukkan angka pertama: ")
+        angka2 = input_angka("Masukkan angka kedua: ")
 
-    elif pilihan == "2":
-        angka1 = float(input("Masukkan angka pertama: "))
-        angka2 = float(input("Masukkan angka kedua: "))
-        hasil = angka1 - angka2
-        print("Hasil pengurangan:", hasil)
+        if pilihan == "1":
+            hasil = angka1 + angka2
+            print("Hasil penjumlahan:", hasil)
 
-    elif pilihan == "3":
-        angka1 = float(input("Masukkan angka pertama: "))
-        angka2 = float(input("Masukkan angka kedua: "))
-        hasil = angka1 * angka2
-        print("Hasil perkalian:", hasil)
+        elif pilihan == "2":
+            hasil = angka1 - angka2
+            print("Hasil pengurangan:", hasil)
 
-    elif pilihan == "4":
-        angka1 = float(input("Masukkan angka pertama: "))
-        angka2 = float(input("Masukkan angka kedua: "))
-        if angka2 == 0:
-            print("Error: Tidak bisa membagi dengan nol!")
-        else:
-            hasil = angka1 / angka2
-            print("Hasil pembagian:", hasil)
+        elif pilihan == "3":
+            hasil = angka1 * angka2
+            print("Hasil perkalian:", hasil)
+
+        elif pilihan == "4":
+            if angka2 == 0:
+                print("Error: Tidak bisa membagi dengan nol!")
+            else:
+                hasil = angka1 / angka2
+                print("Hasil pembagian:", hasil)
 
     else:
         print("Pilihan tidak tersedia!")
